@@ -4,16 +4,51 @@
 
 ## Problem
 
-_Description not available._
+### Constructor Call Order
+
+What is the order of constructor calls when you create an ElectricCar object?
+
+```
+class Vehicle {
+    Vehicle() {
+        System.out.println("Vehicle constructor");
+    }
+
+    void start() {
+        System.out.println("Vehicle started");
+    }
+}
+
+class Car extends Vehicle {
+    Car() {
+        System.out.println("Car constructor");
+    }
+
+    void start() {
+        System.out.println("Car started");
+    }
+}
+
+class ElectricCar extends Car {
+    ElectricCar() {
+        System.out.println("ElectricCar constructor");
+    }
+
+    void start() {
+        System.out.println("ElectricCar started");
+    }
+}
+
+```
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T14:21:39.468Z  
+**Submitted:** 2026-12-04T14:21:57.627Z  
 
-```java
+```cpp
 // Base class
 class Vehicle {
     String make;
