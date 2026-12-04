@@ -13,7 +13,7 @@ Which of the following is true about method overriding in Java with respect to a
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:25:24.616Z  
+**Submitted:** 2026-12-04T19:25:27.083Z  
 
 ```cpp
 class Vehicle {
