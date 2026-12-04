@@ -13,7 +13,7 @@ Which of the following is NOT a requirement for method overriding in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:25:36.923Z  
+**Submitted:** 2026-12-04T19:25:39.016Z  
 
 ```cpp
 class Vehicle {
