@@ -4,48 +4,43 @@
 
 ## Problem
 
-### Practice Problem - Employee Object and GC
+### Practice Problem - Replace a Product Object
 
-In Java, an object becomes eligible for Garbage Collection when it is no longer reachable through any reference.
+In Java, an object becomes eligible for Garbage Collection when no reference points to it.
 
-In this problem, you will create an `Employee` object using the employee name and salary provided as input. Then, you will replace the reference with a new `Employee` object.
+In this problem, you will create a `Product` object using the details provided as input. Then, you will replace it with another `Product` object using the same reference variable.
 
-When the reference is reassigned, the first `Employee` object becomes eligible for Garbage Collection.
+When the reference is reassigned, the first `Product` object becomes unreachable and is eligible for Garbage Collection.
 
 Complete the given program to:
 
-- Read the names and salaries of two employees.
-- Create an Employee object using the first employee's details.
-- Print the first employee's details.
-- Reassign the same reference to a new Employee object using the second employee's details.
-- Print the second employee's details.
+- Read the name and price of two products.
+- Create a Product object using the first product's details.
+- Print the first product's details.
+- Reassign the same reference variable to a new Product object using the second product's details.
+- Print the second product's details.
 - Request Garbage Collection using System.gc().
 - Print a confirmation message.
-
- **Input Format** 
-
- **Output Format** 
-
 ### Input Format
 
-The first line contains the name of the first employee.
+The first line contains the name of the first product.
 
-The second line contains the salary of the first employee.
+The second line contains the price of the first product.
 
-The third line contains the name of the second employee.
+The third line contains the name of the second product.
 
-The fourth line contains the salary of the second employee.
+The fourth line contains the price of the second product.
 
 ### Output Format
 
-Print the first employee's details in the following format:
+Print the first product's details:
 
 ```
-Employee: <name>, Salary: <salary>
+Product: <name>, Price: <price>
 
 ```
 
-Print the second employee's details in the same format.
+Print the second product's details in the same format.
 
 Finally, print:
 
@@ -56,15 +51,15 @@ Input
 Output
 
 ```
-Rahul
-50000
-Priya
-65000
+Laptop
+55000
+Mobile
+25000
 ```
 
 ```
-Employee: Rahul, Salary: 50000
-Employee: Priya, Salary: 65000
+Product: Laptop, Price: 55000
+Product: Mobile, Price: 25000
 Garbage Collection requested
 ```
 
@@ -73,15 +68,15 @@ Input
 Output
 
 ```
-Amit
-45000
-Neha
-70000
+Keyboard
+1500
+Mouse
+800
 ```
 
 ```
-Employee: Amit, Salary: 45000
-Employee: Neha, Salary: 70000
+Product: Keyboard, Price: 1500
+Product: Mouse, Price: 800
 Garbage Collection requested
 ```
 
@@ -90,19 +85,24 @@ Garbage Collection requested
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-05T16:58:02.421Z  
+**Submitted:** 2026-12-04T14:13:35.079Z  
 
 ```java
 import java.util.Scanner;
 
-class Employee {
+class Product {
     String name;
-    int salary;
+    int price;
 
-    Employee(String name, int salary) {
+    Product(String name, int price) {
         this.name = name;
-        this.salary = salary;
+        this.price = price;
     }
+
+
+void display() {
+    System.out.println("Product: "+ name +",Price: "+price);
+   }
 }
 
 public class Main {
@@ -110,19 +110,18 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         String firstName = sc.nextLine();
-        int firstSalary = sc.nextInt();
+        int firstPrice = sc.nextInt();
         sc.nextLine();
 
         String secondName = sc.nextLine();
-        int secondSalary = sc.nextInt();
+        int secondPrice = sc.nextInt();
+        Product product = new Product(firstName,firstPrice);
 
-        Employee employee = new Employee(firstName, firstSalary );
+        System.out.println("Product: " + product.name + ", Price: " + product.price);
 
-        System.out.println("Employee: " + employee.name + ", Salary: " + employee.salary);
+        product = new Product(secondName,secondPrice);
 
-        employee = new Employee(secondName,secondSalary);
-
-        System.out.println("Employee: " + employee.name + ", Salary: " + employee.salary);
+        System.out.println("Product: "+ product.name + ", Price: " + product.price);
 
         System.gc();
 
