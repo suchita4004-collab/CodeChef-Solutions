@@ -1,43 +1,59 @@
-import java.util.Scanner;
+// Base class
+class Student {
+    private String studentName;
 
-// Base class Animal
-class Animal {
-    String name;
+    public Student(String studentName) {
+        this.studentName = studentName;
+    }
 
-    Animal(String name) {
-        this.name = name;
+    public void displayDetails() {
+        System.out.println(studentName);
     }
 }
 
-// Derived class Dog
-class Dog extends Animal {
-    String breed;
+// Graduate class (inherits from Student)
+class Graduate extends Student {
+    private int graduationYear;
 
-    Dog(String name, String breed) {
-        super(name);
-        this.breed = breed;
+    public Graduate(String studentName, int graduationYear) {
+        super(studentName);
+        this.graduationYear = graduationYear;
+        
     }
 
-    void displayInfo() {
-        System.out.println(name);
-        System.out.println(breed);
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println(graduationYear);
+        
+    }
+}
+
+// Postgraduate class (inherits from Graduate)
+class Postgraduate extends Graduate {
+    private String thesisTopic;
+
+    public Postgraduate(String studentName, int graduationYear, String thesisTopic) {
+      super(studentName, graduationYear);
+      this.thesisTopic = thesisTopic;
+    }
+
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println(thesisTopic);
+        
     }
 }
 
 class Codechef {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        // Create instances of Student and Postgraduate
+        Student student = new Student("Alice");
+        
+        Postgraduate postgraduate = new Postgraduate("Carol", 2025, "Quantum Mechanics");
 
-        // Read input for name and breed
-        String name = scanner.next();
-        String breed = scanner.next();
-
-        // Create a Dog object
-        Dog myDog = new Dog(name, breed);
-
-        // Display information about the Dog
-        myDog.displayInfo();
-
-        scanner.close();
+        // Display details of each student type
+        student.displayDetails();
+        System.out.println();
+        postgraduate.displayDetails();
     }
 }
