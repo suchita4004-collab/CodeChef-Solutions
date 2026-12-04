@@ -4,18 +4,16 @@
 
 ## Problem
 
-### Advantages of Function Overloading
-
-What is the main advantage of function overloading in Java?
+_Description not available._
 
 ## Solution
 
-**Language:** C++  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:13:42.890Z  
+**Submitted:** 2026-12-04T19:13:37.588Z  
 
-```cpp
+```java
 import java.util.Scanner;
 
 class ShapeCalculator {
