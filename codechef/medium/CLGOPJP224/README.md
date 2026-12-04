@@ -13,7 +13,7 @@ Can constructors in Java be overloaded like regular methods?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:09:42.127Z  
+**Submitted:** 2026-12-04T19:09:45.705Z  
 
 ```cpp
 class Calculator {
