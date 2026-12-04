@@ -1,13 +1,18 @@
 import java.util.Scanner;
 
-class Employee {
+class Product {
     String name;
-    int salary;
+    int price;
 
-    Employee(String name, int salary) {
+    Product(String name, int price) {
         this.name = name;
-        this.salary = salary;
+        this.price = price;
     }
+
+
+void display() {
+    System.out.println("Product: "+ name +",Price: "+price);
+   }
 }
 
 public class Main {
@@ -15,19 +20,18 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         String firstName = sc.nextLine();
-        int firstSalary = sc.nextInt();
+        int firstPrice = sc.nextInt();
         sc.nextLine();
 
         String secondName = sc.nextLine();
-        int secondSalary = sc.nextInt();
+        int secondPrice = sc.nextInt();
+        Product product = new Product(firstName,firstPrice);
 
-        Employee employee = new Employee(firstName, firstSalary );
+        System.out.println("Product: " + product.name + ", Price: " + product.price);
 
-        System.out.println("Employee: " + employee.name + ", Salary: " + employee.salary);
+        product = new Product(secondName,secondPrice);
 
-        employee = new Employee(secondName,secondSalary);
-
-        System.out.println("Employee: " + employee.name + ", Salary: " + employee.salary);
+        System.out.println("Product: "+ product.name + ", Price: " + product.price);
 
         System.gc();
 
