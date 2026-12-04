@@ -8,27 +8,32 @@ class Product {
         this.name = name;
         this.price = price;
     }
+
+
+void display() {
+    System.out.println("Product: "+ name +",Price: "+price);
+   }
 }
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        String firstName = __________;
-        int firstPrice = __________;
+        String firstName = sc.nextLine();
+        int firstPrice = sc.nextInt();
+        sc.nextLine();
 
-        String secondName = __________;
-        int secondPrice = __________;
+        String secondName = sc.nextLine();
+        int secondPrice = sc.nextInt();
+        Product product = new Product(firstName,firstPrice);
 
-        Product product = __________;
+        System.out.println("Product: " + product.name + ", Price: " + product.price);
 
-        System.out.println("Product: " + __________ + ", Price: " + __________);
+        product = new Product(secondName,secondPrice);
 
-        product = __________;
+        System.out.println("Product: "+ product.name + ", Price: " + product.price);
 
-        System.out.println("Product: " + __________ + ", Price: " + __________);
-
-        __________;
+        System.gc();
 
         System.out.println("Garbage Collection requested");
 
