@@ -4,18 +4,22 @@
 
 ## Problem
 
-### Multiple Choice Question
+### Object as Parameter
 
-When you pass an object as a parameter to a method in Java, what are you actually passing?
+In Java, you can pass objects as parameters to methods just like you pass other data types such as integers or strings. When you pass an object as a parameter, you are essentially passing a reference to the object, allowing the method to access and manipulate the object's properties and behavior.
+
+In this example, the `printPersonInfo` method takes a `Person` object as a parameter, and it can access the `name` and `age` properties of the `Person` object to print their values.
+
+When you pass an object as a parameter, you're passing a reference to the object, so any changes made to the object's properties within the method will affect the original object outside the method as well. This is because the reference points to the same memory location where the object's data is stored.
 
 ## Solution
 
-**Language:** C++  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T18:31:04.783Z  
+**Submitted:** 2026-12-04T18:30:41.963Z  
 
-```cpp
+```java
 class Person {
     private String name;
     private int age;
