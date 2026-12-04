@@ -4,82 +4,69 @@
 
 ## Problem
 
-_Description not available._
+### Vehicle accelerates!!
+
+You are tasked with simulating the acceleration of different vehicles.
+Create a Java program to model various vehicles.
+Start by defining a base class `Vehicle` with a method `accelerate()`. Then, create two subclasses, `Car` and `Bicycle`, which extend the `Vehicle` class.
+These subclasses should override the `accelerate()` method to provide specific implementations for accelerating each type of vehicle.
+
+- The Vehicle class should have a method accelerate() which prints: "The vehicle accelerates."
+- The Car class should have a constructor that takes an initial speed (an integer) as an argument. When the accelerate() method is called for a car, it should increase the speed by 10 km/h and print: "The car accelerates. Current speed: {currentSpeed} km/h," where {currentSpeed} is the updated speed of the car.
+- The Bicycle class should have a constructor that takes an initial speed (an integer) as an argument. When the accelerate() method is called for a bicycle, it should increase the speed by 5 km/h and print: "The bicycle accelerates. Current speed: {currentSpeed} km/h," where {currentSpeed} is the updated speed of the bicycle.
+### Task
+
+Your task is to complete the `Vehicle`, `Car`, and `Bicycle` classes according to the specifications and demonstrate their acceleration in the `Main` class.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:22:27.125Z  
+**Submitted:** 2026-12-04T19:24:58.184Z  
 
 ```java
-class Shape {
-    public int calculateArea() {
-        return 0;
-    }
-
-    public int calculatePerimeter() {
-        return 0;
+class Vehicle {
+    public void accelerate() {
+        System.out.println("The vehicle accelerates.");
     }
 }
 
-class Rectangle extends Shape {
-    private int length;
-    private int width;
+class Car extends Vehicle {
+    private int speed;
 
-    public Rectangle(int length, int width) {
-        this.length = length;
-        this.width = width;
+    public Car(int initialSpeed) {
+        this.speed = initialSpeed;
     }
 
     @Override
-    public int calculateArea() {
-        return length*width;
-        
-    }
-
-    @Override
-    public int calculatePerimeter() {
-        return 2* (length + width);
-        
+    public void accelerate() {
+        speed += 10;
+        System.out.println("The car accelerates. Current speed: " + speed + " km/h");
     }
 }
 
-class Square extends Shape {
-    private int side;
+class Bicycle extends Vehicle {
+    private int speed;
 
-    public Square(int side) {
-        this.side = side;
+    public Bicycle(int initialSpeed) {
+        this.speed = initialSpeed;
     }
 
     @Override
-    public int calculateArea() {
-        return side*side;
-        
-    }
-
-    @Override
-    public int calculatePerimeter() {
-        return 4* side;
+    public void accelerate() {
+        speed += 5;
+        System.out.println("The bicycle accelerates. Current speed: " + speed + " km/h");
     }
 }
 
 class Codechef {
     public static void main(String[] args) {
-        Rectangle rectangle = new Rectangle(4, 6);
-        Square square = new Square(5);
+        Car car = new Car(20); // Initial speed of the car is 20 km/h
+        Bicycle bicycle = new Bicycle(15); // Initial speed of the bicycle is 15 km/h
 
-        int rectangleArea = rectangle.calculateArea();
-        int rectanglePerimeter = rectangle.calculatePerimeter();
-
-        int squareArea = square.calculateArea();
-        int squarePerimeter = square.calculatePerimeter();
-
-        System.out.println("Rectangle Area: " + rectangleArea);
-        System.out.println("Rectangle Perimeter: " + rectanglePerimeter);
-        System.out.println("Square Area: " + squareArea);
-        System.out.println("Square Perimeter: " + squarePerimeter);
+        car.accelerate(); // Accelerate the car
+        bicycle.accelerate(); // Accelerate the bicycle
     }
 }
 
