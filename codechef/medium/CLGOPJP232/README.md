@@ -13,7 +13,7 @@ What happens if a subclass attempts to override a final method from the supercla
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T19:25:07.642Z  
+**Submitted:** 2026-12-04T19:25:11.983Z  
 
 ```cpp
 class Vehicle {
