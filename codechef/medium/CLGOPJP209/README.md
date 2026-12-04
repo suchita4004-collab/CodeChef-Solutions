@@ -4,38 +4,26 @@
 
 ## Problem
 
-### Animal Class
+### Student and Postgraduate
 
-Suppose you are designing a basic system to model different types of animals. There are two types of animals: Animal and Dog. Each animal has an attribute called name.
+Create a Java program that models the hierarchy of students and postgraduates in an educational institution. Use multilevel inheritance to represent the following classes:
 
-- Create a base class Animal with a property name (a string).
-- Create a class Dog that inherits from Animal. The Dog class should have an additional property breed (a string) to represent the breed of the dog.
-- In the main function, create an instance of the Dog class, set its name and breed properties, and then display the name and breed of the dog.
-
-Ensure that the base class Animal and the derived class Dog are correctly designed and that the properties are inherited and initialized properly.
-
+- Student Class: This is the base class that contains the following attributes: studentName (String): The name of the student. It also contains a method displayDetails that displays the student's name.
+- Graduate Class: This class inherits from the Student class and adds the following attribute: graduationYear (int): The year the student is expected to graduate. It overrides the displayDetails method to include the graduation year.
+- Postgraduate Class: This class inherits from the Graduate class and adds the following attributes: thesisTopic (String): The topic of the postgraduate student's thesis. It overrides the displayDetails method to include the thesis topic.
 ### Task
 
-Given name and breed of dog as input, use display function to print the information of dog.
+Complete the Graduate and Postgraduate Class to demonstrate the use of multilevel inheritance by creating instances of the `Student` and `Postgraduate` classes and displaying their details.
 
-### Input Format
-- First line contain the name of the dog.
-- Second line contain the breed of the dog.
-### Output Format
-- Print name of the dog on first line.
-- Print breed of the dog on second line.
-### Sample 1:
-Input
-Output
+### Expected Output
 
 ```
-Buddy
-Retriever
-```
+Alice
 
-```
-Buddy
-Retriever
+Carol
+2025
+Quantum Mechanics
+
 ```
 
 ## Solution
@@ -43,53 +31,68 @@ Retriever
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T14:26:11.504Z  
+**Submitted:** 2026-12-04T14:33:28.509Z  
 
 ```java
-import java.util.Scanner;
+// Base class
+class Student {
+    private String studentName;
 
-// Base class Animal
-class Animal {
-    String name;
+    public Student(String studentName) {
+        this.studentName = studentName;
+    }
 
-    Animal(String name) {
-        this.name = name;
+    public void displayDetails() {
+        System.out.println(studentName);
     }
 }
 
-// Derived class Dog
-class Dog extends Animal {
-    String breed;
+// Graduate class (inherits from Student)
+class Graduate extends Student {
+    private int graduationYear;
 
-    Dog(String name, String breed) {
-        super(name);
-        this.breed = breed;
+    public Graduate(String studentName, int graduationYear) {
+        super(studentName);
+        this.graduationYear = graduationYear;
+        
     }
 
-    void displayInfo() {
-        System.out.println(name);
-        System.out.println(breed);
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println(graduationYear);
+        
+    }
+}
+
+// Postgraduate class (inherits from Graduate)
+class Postgraduate extends Graduate {
+    private String thesisTopic;
+
+    public Postgraduate(String studentName, int graduationYear, String thesisTopic) {
+      super(studentName, graduationYear);
+      this.thesisTopic = thesisTopic;
+    }
+
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println(thesisTopic);
+        
     }
 }
 
 class Codechef {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        // Create instances of Student and Postgraduate
+        Student student = new Student("Alice");
+        
+        Postgraduate postgraduate = new Postgraduate("Carol", 2025, "Quantum Mechanics");
 
-        // Read input for name and breed
-        String name = scanner.next();
-        String breed = scanner.next();
-
-        // Create a Dog object
-        Dog myDog = new Dog(name, breed);
-
-        // Display information about the Dog
-        myDog.displayInfo();
-
-        scanner.close();
+        // Display details of each student type
+        student.displayDetails();
+        System.out.println();
+        postgraduate.displayDetails();
     }
 }
-
 ```
 
 ---
