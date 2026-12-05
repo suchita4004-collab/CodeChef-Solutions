@@ -13,7 +13,7 @@ When a synchronized method is called by a thread, what happens to other threads 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:11:22.207Z  
+**Submitted:** 2026-12-05T12:11:25.295Z  
 
 ```cpp
 class Codechef {
