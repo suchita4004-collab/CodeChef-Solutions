@@ -23,7 +23,7 @@ Run the code to demonstrate how to handle the exceptions and display the error m
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:13:56.139Z  
+**Submitted:** 2026-12-05T11:13:58.502Z  
 
 ```java
 import java.util.InputMismatchException;
