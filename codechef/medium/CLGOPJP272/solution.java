@@ -1,22 +1,17 @@
-// Custom exception class
-class CustomException extends Exception {
-    public CustomException(String message) {
-        super(message);
-    }
-}
-
-// A sample class that uses the custom exception
 class Codechef {
-    public static void main(String[] args) {
-        try {
-            int age = -5;
-            if (age < 0) {
-                throw new CustomException("Age cannot be negative");
-            }
+    // static Method declaration with 'throws' keyword
+    public static int convertStringToInt(String str) throws NumberFormatException {
+        return Integer.parseInt(str);
+    }
 
-            System.out.println("Age is: " + age);
-        } catch (CustomException e) {
-            System.out.println("Custom Exception caught: " + e.getMessage());
+    public static void main(String[] args) {
+        String nonNumericString = "abc";
+
+        try {
+            int result = convertStringToInt(nonNumericString);
+            System.out.println("Converted value: " + result);
+        } catch (NumberFormatException e) {
+            System.out.println("An error occurred: " + e.getMessage());
         }
     }
 }
