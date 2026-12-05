@@ -13,7 +13,7 @@ In a Java try-catch block with multiple catch clauses, how are the catch blocks 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:14:19.275Z  
+**Submitted:** 2026-12-05T11:14:21.802Z  
 
 ```cpp
 import java.util.InputMismatchException;
