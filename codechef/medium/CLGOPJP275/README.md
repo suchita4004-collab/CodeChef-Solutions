@@ -13,7 +13,7 @@ Which of the following is NOT a checked exception in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:11:37.239Z  
+**Submitted:** 2026-12-05T11:11:39.965Z  
 
 ```cpp
 import java.util.InputMismatchException;
