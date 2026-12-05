@@ -26,7 +26,7 @@ In this example, the `join` method is called on the `myThread` instance, causing
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:30:43.405Z  
+**Submitted:** 2026-12-05T11:30:41.359Z  
 
 ```java
 class MyThread extends Thread {
