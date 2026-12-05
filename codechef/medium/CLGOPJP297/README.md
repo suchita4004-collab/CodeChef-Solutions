@@ -4,7 +4,7 @@
 
 ## Problem
 
-mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in mitwpu_9120 1272261561.s@mitwpu.edu.in
+### Coding Problem
 
 Write a Java program that uses multithreading to calculate the sum of elements in an array of size 9 concurrently. The program should divide the array into three segments, and each thread should calculate the sum of a segment. Finally, the main thread should combine the individual sums to calculate the total sum of the array.
 
@@ -42,7 +42,7 @@ Total Sum: 45
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-24T07:23:54.174Z  
+**Submitted:** 2026-12-05T11:41:32.203Z  
 
 ```java
 import java.util.ArrayList;
@@ -57,13 +57,17 @@ class Codechef {
 
     // Function to calculate the sum of a segment
     static void calculateSegmentSum(List<Integer> array, int segmentId, int[] segmentSum) {
-        int start =segmentId * 3;
-        int end = start + 3;
+        int segmentSize = ARRAY_SIZE / NUM_SEGMENTS;
+        int start = segmentId * segmentSize;
+        int end = start + segmentSize;
         int sum = 0;
-        for (int i = start; i < end; i++){
-            sum += array.get(i);
+        for( int i =start ;i < end; i++){
+            sum +=array.get(i);
+            
         }
-        segmentSum[segmentId]=sum;
+        synchronized (lock){
+            segmentSum[segmentId] = sum;
+        }
         
     }
 
