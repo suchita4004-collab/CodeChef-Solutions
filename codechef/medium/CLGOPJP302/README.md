@@ -13,7 +13,7 @@ Which of the following statements about the yield() method is true?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:42:15.906Z  
+**Submitted:** 2026-12-05T11:42:19.485Z  
 
 ```cpp
 class Codechef {
