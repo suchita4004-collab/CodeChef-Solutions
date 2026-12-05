@@ -4,16 +4,18 @@
 
 ## Problem
 
-_Description not available._
+### Multiple Choice Question
+
+What is the purpose of the join() method in Java multithreading?
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:31:00.399Z  
+**Submitted:** 2026-12-05T11:31:07.139Z  
 
-```java
+```cpp
 class ThreadFunction1 implements Runnable {
     @Override
     public void run() {
