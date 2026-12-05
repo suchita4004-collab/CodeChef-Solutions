@@ -13,7 +13,7 @@ What is the primary purpose of a abstract method in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T05:59:17.155Z  
+**Submitted:** 2026-12-05T05:59:20.315Z  
 
 ```cpp
 abstract class Vehicle {
