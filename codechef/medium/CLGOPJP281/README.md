@@ -13,7 +13,7 @@ What happens if you have multiple catch clauses, but none of them match the type
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:14:30.406Z  
+**Submitted:** 2026-12-05T11:14:32.574Z  
 
 ```cpp
 import java.util.InputMismatchException;
