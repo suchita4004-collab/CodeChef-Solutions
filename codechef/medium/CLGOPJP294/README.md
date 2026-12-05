@@ -13,7 +13,7 @@ What is the purpose of the join() method in Java multithreading?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:31:07.139Z  
+**Submitted:** 2026-12-05T11:31:09.407Z  
 
 ```cpp
 class ThreadFunction1 implements Runnable {
