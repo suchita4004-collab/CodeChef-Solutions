@@ -27,7 +27,7 @@ Observe the function implementation, and click the "Submit" button to run the te
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T19:34:11.174Z  
+**Submitted:** 2026-12-05T19:36:21.114Z  
 
 ```cpp
 import java.nio.file.Files;
