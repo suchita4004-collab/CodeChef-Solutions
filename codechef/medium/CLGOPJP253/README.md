@@ -13,7 +13,7 @@ Which keyword is used to define a nested class within an enclosing class in Java
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T06:17:46.524Z  
+**Submitted:** 2026-12-05T06:17:49.311Z  
 
 ```cpp
 class Name {
