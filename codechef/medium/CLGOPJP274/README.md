@@ -13,7 +13,7 @@ Which of the following is true about exception handling in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:11:22.204Z  
+**Submitted:** 2026-12-05T11:11:25.176Z  
 
 ```cpp
 import java.util.InputMismatchException;
