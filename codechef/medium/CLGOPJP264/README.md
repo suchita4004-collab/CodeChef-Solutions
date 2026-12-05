@@ -13,7 +13,7 @@ In dynamic method dispatch, what happens if the subclass doesn't have an overrid
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:01:38.097Z  
+**Submitted:** 2026-12-05T11:01:41.726Z  
 
 ```cpp
 class Shape {
