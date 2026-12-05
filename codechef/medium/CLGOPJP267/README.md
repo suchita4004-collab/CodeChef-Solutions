@@ -26,7 +26,7 @@ This demonstrates how to handle the division by zero exception in Java to preven
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:06:39.657Z  
+**Submitted:** 2026-12-05T11:06:42.675Z  
 
 ```java
 class DivisionByZeroExample {
