@@ -13,7 +13,7 @@ Which exception can be thrown when using Thread.sleep()?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:31:20.658Z  
+**Submitted:** 2026-12-05T11:31:24.159Z  
 
 ```cpp
 class ThreadFunction1 implements Runnable {
