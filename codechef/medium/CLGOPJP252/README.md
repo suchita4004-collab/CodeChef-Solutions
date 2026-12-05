@@ -38,7 +38,7 @@ class Codechef {
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T06:17:31.272Z  
+**Submitted:** 2026-12-05T06:17:34.068Z  
 
 ```cpp
 class Name {
