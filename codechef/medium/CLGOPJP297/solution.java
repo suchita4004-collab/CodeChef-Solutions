@@ -10,13 +10,17 @@ class Codechef {
 
     // Function to calculate the sum of a segment
     static void calculateSegmentSum(List<Integer> array, int segmentId, int[] segmentSum) {
-        int start =segmentId * 3;
-        int end = start + 3;
+        int segmentSize = ARRAY_SIZE / NUM_SEGMENTS;
+        int start = segmentId * segmentSize;
+        int end = start + segmentSize;
         int sum = 0;
-        for (int i = start; i < end; i++){
-            sum += array.get(i);
+        for( int i =start ;i < end; i++){
+            sum +=array.get(i);
+            
         }
-        segmentSum[segmentId]=sum;
+        synchronized (lock){
+            segmentSum[segmentId] = sum;
+        }
         
     }
 
