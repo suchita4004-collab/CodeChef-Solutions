@@ -13,7 +13,7 @@ Upcasting is often used in Java in the context of:
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:01:12.175Z  
+**Submitted:** 2026-12-05T11:01:15.258Z  
 
 ```cpp
 class Shape {
