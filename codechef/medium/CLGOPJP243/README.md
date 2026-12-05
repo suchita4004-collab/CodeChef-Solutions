@@ -13,7 +13,7 @@ Can an abstract class have constructors in Java?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T05:59:30.005Z  
+**Submitted:** 2026-12-05T05:59:32.262Z  
 
 ```cpp
 abstract class Vehicle {
