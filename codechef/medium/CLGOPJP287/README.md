@@ -13,7 +13,7 @@ What is the scope of variables declared inside an inner try block in a nested tr
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T19:11:26.047Z  
+**Submitted:** 2026-12-05T19:11:28.647Z  
 
 ```cpp
 import java.util.*;
