@@ -13,7 +13,7 @@ What happens when a non-static (instance) method is marked as static synchronize
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T12:11:41.265Z  
+**Submitted:** 2026-12-05T12:11:39.001Z  
 
 ```cpp
 class Codechef {
