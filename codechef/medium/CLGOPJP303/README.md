@@ -13,7 +13,7 @@ How can a thread check if it has been interrupted using the isInterrupted() meth
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:42:36.077Z  
+**Submitted:** 2026-12-05T11:42:38.957Z  
 
 ```cpp
 class Codechef {
