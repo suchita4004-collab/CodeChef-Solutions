@@ -48,7 +48,7 @@ Hourly Rate: $4
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:05:46.981Z  
+**Submitted:** 2026-12-05T11:05:59.973Z  
 
 ```java
 import java.util.Scanner;
