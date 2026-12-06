@@ -4,52 +4,43 @@
 
 ## Problem
 
-### TreeMap
+### Practice - Map Interface
 
-Think of a TreeMap as a magical tool that helps you organize data in a tree-like structure. It allows you to store key-value pairs, just like a regular Map, but with a twist - the keys are sorted in a specific order. This means you can easily access, search, and manipulate the data based on the keys.
+--
 
-Let me give you an example. Say you have a list of students and their corresponding grades. You can create a TreeMap with the student names as keys and their grades as values. Now, you can easily find the grade of any student by searching for their name in the TreeMap.
+ **Write a program to do the following using the appropriate Map Interface** 
 
-Here's some code to demonstrate how TreeMap works:
+- Create a Map to store the name and height of a person
+- The Keys and their Values being: ("Bob"=6.0, "Alice"=5.6, "Charlie"=5.9)
+- Remove a person from the map whose name goes by "Charlie"
+- Print the updated Map in alphabetical order.
 
-```
-Map<String, Integer> grades = new TreeMap<>();
-grades.put("Alice", 90);
-grades.put("Bob", 80);
-grades.put("Charlie", 70);
-
-// To get Alice's grade:
-int aliceGrade = grades.get("Alice");
-
-```
-
-The keys here will be sorted in alphabetic order, making it easy to search for a specific key.
+--
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T12:58:15.890Z  
+**Submitted:** 2026-12-06T13:48:56.201Z  
 
 ```java
-// Click Submit to check the output
+// Update the '_' to solve the problem
 import java.util.*;
 
 class Codechef
 {
 	public static void main (String[] args)
 	{
-        Map<String, Integer> grades = new TreeMap<>();
+        Map<String, Double> map = new TreeMap<String, Double>();
         
-        grades.put("Alice", 90);
-        grades.put("Charlie", 80);
-        grades.put("Bob", 70);
+        map.put("Bob", 6.0);
+        map.put("Charlie", 5.9);
+        map.put("Alice", 5.6);
         
-        int aliceGrade = grades.get("Alice");
-        System.out.println(aliceGrade);
-        // Notice how the map is sorted
-        System.out.println(grades);
+        map.remove("Charlie");
+        
+        System.out.println(map);
 	}
 }
 ```
