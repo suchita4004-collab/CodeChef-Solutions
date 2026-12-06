@@ -5,15 +5,12 @@ class Codechef
 {
 	public static void main (String[] args)
 	{
-        Map<String, Integer> cart = new LinkedHashMap<>();
+        HashMap<String, Integer> phoneNumbers = new HashMap<>();
         
-        cart.put("apple", 1);
-        cart.put("orange", 2);
-        cart.put("banana", 3);
+        phoneNumbers.put("Alice", 123456789);
+        phoneNumbers.put("Bob", 987654321);
         
-        int orangeCount = cart.get("orange");
-        
-        System.out.println(orangeCount);
-        System.out.println(cart);
+        int aliceNumber = phoneNumbers.get("Alice");
+        System.out.println(aliceNumber);
 	}
 }
