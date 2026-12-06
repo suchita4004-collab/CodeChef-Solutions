@@ -22,10 +22,10 @@
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T14:04:05.725Z  
+**Submitted:** 2026-12-06T14:41:01.177Z  
 
 ```java
-// Update the '_' to solve the problem
+// Solution as follows
 import java.util.*;
 class Person {
     String name;
@@ -68,6 +68,7 @@ class Codechef {
         }
     }
 }
+
 ```
 
 ---
