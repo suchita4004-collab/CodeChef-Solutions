@@ -4,44 +4,30 @@
 
 ## Problem
 
-### Palindrome Check
+### first N Fibonacci
 
-Write a program to determine whether a given string `S` is a palindrome. A palindrome is a string that reads the same forwards and backwards.
+Write a program to generate the series of first `N` Fibonacci numbers.
 
 ### Input Format
 
-A single line containing a string `S`. The string will consist of lowercase English letters.
+A single integer `N`, the number of Fibonacci terms to generate.
 
 ### Output Format
 
-Print "True" if the given string `S` is a palindrome, and "False" otherwise.
+Print the first `N` Fibonacci numbers separated by spaces.
 
 ### Constraints
-
-$1 ≤ |S| ≤ 10^6$
-
+- $1 ≤ N ≤ 40$
 ### Sample 1:
 Input
 Output
 
 ```
-racecar
+5
 ```
 
 ```
-True
-```
-
-### Sample 2:
-Input
-Output
-
-```
-micro
-```
-
-```
-False
+0 1 1 2 3
 ```
 
 ## Solution
@@ -49,35 +35,36 @@ False
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T14:29:23.337Z  
+**Submitted:** 2026-12-06T14:29:11.136Z  
 
 ```java
-import java.util.*;
-import java.lang.*;
 import java.io.*;
+import java.util.*;
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		Scanner sc = new Scanner(System.in);
-		String s = sc.next();
-		int l = 0, r = s.length() - 1;
-		boolean isPal = true;
+public class Main {
+    public static void generateFibonacci(int n, PrintWriter out) {
+        int first = 0, second = 1, next;
 
-		while(l < r){
-			if(s.charAt(l) != s.charAt(r)){
-				isPal = false;
-				break;
-			}
-			l++;
-			r--;
-		}
+        if (n <= 0) return;
 
-		System.out.println(isPal ? "True" : "False");
-	}
+        out.print(first);
+        if (n > 1) out.print(" " + second);
+
+        for (int i = 3; i <= n; i++) {
+            next = first + second;
+            out.print(" " + next);
+            first = second;
+            second = next;
+        }
+        out.println();
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        generateFibonacci(n, new PrintWriter(System.out, true));
+    }
 }
-
 ```
 
 ---
