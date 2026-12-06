@@ -1,4 +1,4 @@
-// Update the '_' to solve the problem
+// Solution as follows
 import java.util.*;
 class Person {
     String name;
