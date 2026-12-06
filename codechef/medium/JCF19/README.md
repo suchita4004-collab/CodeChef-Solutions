@@ -23,10 +23,10 @@
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T14:05:37.005Z  
+**Submitted:** 2026-12-06T14:41:14.079Z  
 
 ```java
-// Update the '_' to solve the problem
+//Solution as follows
 import java.util.*;
 class Codechef {
     public static void main(String[] args) {
