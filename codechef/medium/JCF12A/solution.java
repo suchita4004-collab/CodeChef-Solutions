@@ -1,19 +1,18 @@
-// Click Submit to check the output
+// Update the '_' to solve the problem
 import java.util.*;
 
 class Codechef
 {
 	public static void main (String[] args)
 	{
-        Map<String, Integer> grades = new TreeMap<>();
+        Map<String, Double> map = new TreeMap<String, Double>();
         
-        grades.put("Alice", 90);
-        grades.put("Charlie", 80);
-        grades.put("Bob", 70);
+        map.put("Bob", 6.0);
+        map.put("Charlie", 5.9);
+        map.put("Alice", 5.6);
         
-        int aliceGrade = grades.get("Alice");
-        System.out.println(aliceGrade);
-        // Notice how the map is sorted
-        System.out.println(grades);
+        map.remove("Charlie");
+        
+        System.out.println(map);
 	}
 }
