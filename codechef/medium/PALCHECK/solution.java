@@ -1,25 +1,27 @@
-import java.util.*;
-import java.lang.*;
 import java.io.*;
+import java.util.*;
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		Scanner sc = new Scanner(System.in);
-		String s = sc.next();
-		int l = 0, r = s.length() - 1;
-		boolean isPal = true;
+public class Main {
+    public static void generateFibonacci(int n, PrintWriter out) {
+        int first = 0, second = 1, next;
 
-		while(l < r){
-			if(s.charAt(l) != s.charAt(r)){
-				isPal = false;
-				break;
-			}
-			l++;
-			r--;
-		}
+        if (n <= 0) return;
 
-		System.out.println(isPal ? "True" : "False");
-	}
+        out.print(first);
+        if (n > 1) out.print(" " + second);
+
+        for (int i = 3; i <= n; i++) {
+            next = first + second;
+            out.print(" " + next);
+            first = second;
+            second = next;
+        }
+        out.println();
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        generateFibonacci(n, new PrintWriter(System.out, true));
+    }
 }
